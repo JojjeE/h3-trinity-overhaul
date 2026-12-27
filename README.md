@@ -3,4 +3,4 @@ Overhaul the Trinity suits to use a slim fit suit, instead of the Hitman 2 "bagg
 
 ---
 
-`Jojje.TrinityOverhaul` v2.0.0, by Jojje. This README was automatically generated from the mod's manifest.
+`Jojje.TrinityOverhaul` v2.0.1, by Jojje. This README was automatically generated from the mod's manifest.

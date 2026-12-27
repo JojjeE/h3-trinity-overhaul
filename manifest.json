@@ -4,8 +4,8 @@
 	"name": "The Trinity Overhaul",
 	"description": "Overhaul the Trinity suits to use a slim fit suit, instead of the Hitman 2 \"baggy\" regular fit. Moves the fleur de lis logo from the tie to a small, classy lapel pin. With gloves options and suit options.",
 	"authors": ["Jojje"],
-	"version": "2.0.0",
-	"frameworkVersion": "3.0.5",
+	"version": "2.0.1",
+	"frameworkVersion": "3.0.7",
 	"url": "https://github.com/JojjeE/h3-trinity-overhaul",
 	"conditions": {
 		"supportedGames": ["h3"]
