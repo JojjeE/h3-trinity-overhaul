@@ -215,7 +215,7 @@
 							]
 						}
 					],
-					"displayCondition": "mod_option(\"Jojje.TrinityOverhaul@1.3.0\", \"black\") != Some(\"black-dni\")"
+					"displayCondition": "mod_option(\"Jojje.TrinityOverhaul@2.0.1\", \"black\") != Some(\"black-dni\")"
 				},
 				{
 					"id": "red-variant",
@@ -259,7 +259,7 @@
 							]
 						}
 					],
-					"displayCondition": "mod_option(\"Jojje.TrinityOverhaul@1.3.0\", \"red\") != Some(\"red-dni\")"
+					"displayCondition": "mod_option(\"Jojje.TrinityOverhaul@2.0.1\", \"red\") != Some(\"red-dni\")"
 				},
 				{
 					"id": "white-variant",
@@ -303,7 +303,7 @@
 							]
 						}
 					],
-					"displayCondition": "mod_option(\"Jojje.TrinityOverhaul@1.3.0\", \"white\") != Some(\"white-dni\")"
+					"displayCondition": "mod_option(\"Jojje.TrinityOverhaul@2.0.1\", \"white\") != Some(\"white-dni\")"
 				}
 			]
 		}
